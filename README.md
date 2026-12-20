@@ -29,6 +29,6 @@ One place for all level of abacus students to practice and improve.
 ---
 
 ## How to use it?
-1. Go to inside dist folder
+1. Go inside dist folder
 2. Open the abacusPractice.exe file.
 3. And start practicing.
