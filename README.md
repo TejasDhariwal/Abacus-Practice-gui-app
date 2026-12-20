@@ -4,7 +4,7 @@ One place for all level of abacus students to practice and improve.
 ## Features
 
 * Automatically generates random arithmetic problems
-* Multiple difficulty levels (Easy, Medium, Hard)
+* Multiple difficulty levels
 * Timed practice sessions to simulate real exercises
 * Modern, responsive interface built with **customtkinter**
 * Designed specifically for independent abacus practice
